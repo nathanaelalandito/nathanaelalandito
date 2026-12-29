@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Nathanael Alandito</h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nathanaelalandito&label=Profile%20views&color=0e75b6&style=flat" alt="nathanaelalandito" /> </p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
 - 👨‍💻 All of my projects are available at [https://nathanael-alandito.vercel.app/](https://nathanael-alandito.vercel.app/)
 
 - 📫 How to reach me **nathanaelalandito@gmail.com**
